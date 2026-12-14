@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520">
+<defs>
+<linearGradient id="shell" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".5" stop-color="#bbd8ff"/><stop offset="1" stop-color="#7789df"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#263764"/><stop offset=".5" stop-color="#080e26"/><stop offset="1" stop-color="#101741"/></linearGradient>
+<radialGradient id="sky" cx=".8" cy=".5" r=".65"><stop stop-color="#233978"/><stop offset=".45" stop-color="#101d40"/><stop offset="1" stop-color="#080e1d"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#82adff" opacity=".12"/></pattern>
+<path id="star" d="M0-13Q1-1 12 0Q1 1 0 13Q-1 1-12 0Q-1-1 0-13" fill="#90fff2"/>
+
+</defs>
+<rect width="1000" height="520" rx="27" fill="url(#sky)"/>
+<rect x="1" y="1" width="998" height="518" rx="26" fill="url(#grid)" stroke="#354363" stroke-width="2"/>
+<g font-family="Consolas,monospace">
+<path d="M0 63H1000" stroke="#364467"/>
+<circle cx="39" cy="32" r="8" fill="#ff807f"/><circle cx="66" cy="32" r="8" fill="#ffd073"/><circle cx="93" cy="32" r="8" fill="#51dcb2"/>
+<text x="500" y="40" font-size="21" text-anchor="middle" fill="#a3b9e1">~/dhanush-creates</text>
+<g class="led" fill="#60ffcc"><circle cx="856" cy="32" r="6"/><text x="874" y="39" font-size="20" letter-spacing="2">READY</text></g>
+<text x="52" y="144" font-size="28" fill="#78ffdc">$ whoami</text>
+<text x="46" y="246" font-family="Arial,sans-serif" font-size="104" letter-spacing="-6" font-weight="700" fill="#f8faff">Dhanush S<tspan fill="#78ffdc">.</tspan></text>
+<text x="54" y="303" font-size="29" fill="#c6d6ff">AI/ML · Software · IoT</text>
+<rect x="43" y="356" width="914" height="124" rx="17" fill="#080f20" stroke="#3c5474"/>
+<text x="68" y="400" font-size="23" letter-spacing="3" font-weight="bold" fill="#74fadd" class="led">OPEN TO</text>
+<g class="role" style="--offset:-2s;--n:17;--len:408px" opacity="1">
+<clipPath id="clip0" clipPathUnits="objectBoundingBox"><rect class="mask" width="1" height="1"/></clipPath>
+<text x="68" y="452" font-size="40" textLength="408" lengthAdjust="spacingAndGlyphs" fill="#edf3ff" clip-path="url(#clip0)">AI/ML internships</text>
+<g class="caret" transform="translate(408 0)"><rect class="cursor" x="73" y="420" width="4" height="39" fill="#62ffdf"/></g></g>
+<g class="role" style="--offset:-6s;--n:19;--len:456px" opacity="0">
+<clipPath id="clip1" clipPathUnits="objectBoundingBox"><rect class="mask" width="1" height="1"/></clipPath>
+<text x="68" y="452" font-size="40" textLength="456" lengthAdjust="spacingAndGlyphs" fill="#edf3ff" clip-path="url(#clip1)">Software placements</text>
+<g class="caret" transform="translate(456 0)"><rect class="cursor" x="73" y="420" width="4" height="39" fill="#62ffdf"/></g></g>
+<g class="role" style="--offset:-10s;--n:25;--len:600px" opacity="0">
+<clipPath id="clip2" clipPathUnits="objectBoundingBox"><rect class="mask" width="1" height="1"/></clipPath>
+<text x="68" y="452" font-size="40" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#edf3ff" clip-path="url(#clip2)">Open-source contributions</text>
+<g class="caret" transform="translate(600 0)"><rect class="cursor" x="73" y="420" width="4" height="39" fill="#62ffdf"/></g></g>
+<g class="role" style="--offset:-14s;--n:23;--len:552px" opacity="0">
+<clipPath id="clip3" clipPathUnits="objectBoundingBox"><rect class="mask" width="1" height="1"/></clipPath>
+<text x="68" y="452" font-size="40" textLength="552" lengthAdjust="spacingAndGlyphs" fill="#edf3ff" clip-path="url(#clip3)">Research collaborations</text>
+<g class="caret" transform="translate(552 0)"><rect class="cursor" x="73" y="420" width="4" height="39" fill="#62ffdf"/></g></g>
+<g fill="#7390c8" font-size="22" text-anchor="end"><text x="926" y="402">CSE ’28</text><text x="926" y="448">Chennai, IN</text></g>
+</g>
+<g fill="none" transform="rotate(-21 788 210)"><ellipse cx="788" cy="210" rx="176" ry="74" stroke="#5767bd"/><ellipse cx="788" cy="210" rx="176" ry="74" stroke="#79ffee" stroke-width="3" class="signal" stroke-dasharray="25 145"/></g>
+<use href="#star" x="642" y="141" class="led"/><use href="#star" x="904" y="304"/><use href="#star" x="912" y="113" class="led"/>
+<ellipse cx="781" cy="333" rx="68" ry="6" fill="#739eff" opacity=".3"/>
+<g class="bot">
+<path d="M788 162v-36" stroke="#a1baff" stroke-width="8"/><circle cx="788" cy="118" r="15" fill="#5dfade" opacity=".25"/><circle cx="788" cy="118" r="9" fill="#84ffdc" class="led"/>
+<rect x="665" y="193" width="245" height="65" rx="23" fill="#777ef5"/>
+<rect x="680" y="145" width="216" height="149" rx="62" fill="url(#shell)" stroke="#ddfaff" stroke-width="3"/>
+<rect x="694" y="161" width="184" height="111" rx="45" fill="url(#glass)" stroke="#8597e5" stroke-width="4"/>
+<g class="eyes" fill="#69ffe1"><rect x="733" y="194" width="20" height="46" rx="10"/><rect x="816" y="194" width="20" height="46" rx="10"/></g>
+<path d="M773 233q13 15 26 0" fill="none" stroke="#7affea" stroke-linecap="round" stroke-width="5"/>
+<path d="M709 290l35 12h85l36-12" fill="#6e7bac"/>
+<path d="M753 301h65" stroke="#65fddc" stroke-width="5" stroke-linecap="round"/>
+</g></svg>

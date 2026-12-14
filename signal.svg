@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 138" width="1000" height="138">
+<style>
+@keyframes beat{0%,100%{transform:scaleY(.21)}50%{transform:scaleY(1)}}
+.bar{animation:beat 1.7s ease-in-out infinite;transform-origin:0 69px}
+@keyframes blink{50%{opacity:.25}}.blink{animation:blink 1.5s steps(2) infinite}
+</style>
+<rect width="1000" height="138" rx="24" fill="#080e1d"/>
+<rect x="28" y="60" width="5" rx="2.5" height="18" fill="#958cff" class="bar" style="animation-delay:-0s"/>
+<rect x="38" y="45.5" width="5" rx="2.5" height="47" fill="#64ebd9" class="bar" style="animation-delay:-0.134s"/>
+<rect x="48" y="33.5" width="5" rx="2.5" height="71" fill="#64ebd9" class="bar" style="animation-delay:-0.268s"/>
+<rect x="58" y="26.5" width="5" rx="2.5" height="85" fill="#64ebd9" class="bar" style="animation-delay:-0.402s"/>
+<rect x="68" y="25.5" width="5" rx="2.5" height="87" fill="#64ebd9" class="bar" style="animation-delay:-0.536s"/>
+<rect x="78" y="30.5" width="5" rx="2.5" height="77" fill="#958cff" class="bar" style="animation-delay:-0.67s"/>
+<rect x="88" y="41.5" width="5" rx="2.5" height="55" fill="#64ebd9" class="bar" style="animation-delay:-0.804s"/>
+<rect x="98" y="55.5" width="5" rx="2.5" height="27" fill="#64ebd9" class="bar" style="animation-delay:-0.9380000000000001s"/>
+<rect x="108" y="49.5" width="5" rx="2.5" height="39" fill="#64ebd9" class="bar" style="animation-delay:-1.072s"/>
+<rect x="118" y="36.5" width="5" rx="2.5" height="65" fill="#64ebd9" class="bar" style="animation-delay:-1.206s"/>
+<rect x="128" y="28" width="5" rx="2.5" height="82" fill="#958cff" class="bar" style="animation-delay:-1.34s"/>
+<rect x="138" y="25" width="5" rx="2.5" height="88" fill="#64ebd9" class="bar" style="animation-delay:-1.4740000000000002s"/>
+<rect x="148" y="28.5" width="5" rx="2.5" height="81" fill="#64ebd9" class="bar" style="animation-delay:-1.608s"/>
+<rect x="158" y="37.5" width="5" rx="2.5" height="63" fill="#64ebd9" class="bar" style="animation-delay:-1.742s"/>
+<rect x="168" y="51" width="5" rx="2.5" height="36" fill="#64ebd9" class="bar" style="animation-delay:-1.8760000000000001s"/>
+<rect x="178" y="54" width="5" rx="2.5" height="30" fill="#958cff" class="bar" style="animation-delay:-2.0100000000000002s"/>
+<rect x="188" y="40.5" width="5" rx="2.5" height="57" fill="#64ebd9" class="bar" style="animation-delay:-2.144s"/>
+<rect x="198" y="30" width="5" rx="2.5" height="78" fill="#64ebd9" class="bar" style="animation-delay:-2.278s"/>
+<rect x="208" y="25" width="5" rx="2.5" height="88" fill="#64ebd9" class="bar" style="animation-delay:-2.412s"/>
+<rect x="218" y="26.5" width="5" rx="2.5" height="85" fill="#64ebd9" class="bar" style="animation-delay:-2.5460000000000003s"/>
+<rect x="228" y="34.5" width="5" rx="2.5" height="69" fill="#958cff" class="bar" style="animation-delay:-2.68s"/>
+<rect x="238" y="46.5" width="5" rx="2.5" height="45" fill="#64ebd9" class="bar" style="animation-delay:-2.814s"/>
+<rect x="248" y="59" width="5" rx="2.5" height="20" fill="#64ebd9" class="bar" style="animation-delay:-2.9480000000000004s"/>
+<rect x="258" y="44.5" width="5" rx="2.5" height="49" fill="#64ebd9" class="bar" style="animation-delay:-3.0820000000000003s"/>
+<rect x="268" y="32.5" width="5" rx="2.5" height="73" fill="#64ebd9" class="bar" style="animation-delay:-3.216s"/>
+<rect x="728" y="26" width="5" rx="2.5" height="86" fill="#958cff" class="bar" style="animation-delay:-3.35s"/>
+<rect x="738" y="25.5" width="5" rx="2.5" height="87" fill="#64ebd9" class="bar" style="animation-delay:-3.484s"/>
+<rect x="748" y="31.5" width="5" rx="2.5" height="75" fill="#64ebd9" class="bar" style="animation-delay:-3.6180000000000003s"/>
+<rect x="758" y="42.5" width="5" rx="2.5" height="53" fill="#64ebd9" class="bar" style="animation-delay:-3.7520000000000002s"/>
+<rect x="768" y="56.5" width="5" rx="2.5" height="25" fill="#64ebd9" class="bar" style="animation-delay:-3.886s"/>
+<rect x="778" y="48.5" width="5" rx="2.5" height="41" fill="#958cff" class="bar" style="animation-delay:-4.0200000000000005s"/>
+<rect x="788" y="36" width="5" rx="2.5" height="66" fill="#64ebd9" class="bar" style="animation-delay:-4.154s"/>
+<rect x="798" y="27.5" width="5" rx="2.5" height="83" fill="#64ebd9" class="bar" style="animation-delay:-4.288s"/>
+<rect x="808" y="25" width="5" rx="2.5" height="88" fill="#64ebd9" class="bar" style="animation-delay:-4.422000000000001s"/>
+<rect x="818" y="29" width="5" rx="2.5" height="80" fill="#64ebd9" class="bar" style="animation-delay:-4.556s"/>
+<rect x="828" y="38.5" width="5" rx="2.5" height="61" fill="#958cff" class="bar" style="animation-delay:-4.69s"/>
+<rect x="838" y="52" width="5" rx="2.5" height="34" fill="#64ebd9" class="bar" style="animation-delay:-4.824s"/>
+<rect x="848" y="53" width="5" rx="2.5" height="32" fill="#64ebd9" class="bar" style="animation-delay:-4.958s"/>
+<rect x="858" y="39.5" width="5" rx="2.5" height="59" fill="#64ebd9" class="bar" style="animation-delay:-5.0920000000000005s"/>
+<rect x="868" y="29.5" width="5" rx="2.5" height="79" fill="#64ebd9" class="bar" style="animation-delay:-5.226s"/>
+<rect x="878" y="25" width="5" rx="2.5" height="88" fill="#958cff" class="bar" style="animation-delay:-5.36s"/>
+<rect x="888" y="27" width="5" rx="2.5" height="84" fill="#64ebd9" class="bar" style="animation-delay:-5.494000000000001s"/>
+<rect x="898" y="35" width="5" rx="2.5" height="68" fill="#64ebd9" class="bar" style="animation-delay:-5.628s"/>
+<rect x="908" y="47.5" width="5" rx="2.5" height="43" fill="#64ebd9" class="bar" style="animation-delay:-5.7620000000000005s"/>
+<rect x="918" y="57.5" width="5" rx="2.5" height="23" fill="#64ebd9" class="bar" style="animation-delay:-5.896000000000001s"/>
+<rect x="928" y="43" width="5" rx="2.5" height="52" fill="#958cff" class="bar" style="animation-delay:-6.03s"/>
+<rect x="938" y="32" width="5" rx="2.5" height="74" fill="#64ebd9" class="bar" style="animation-delay:-6.164000000000001s"/>
+<rect x="948" y="26" width="5" rx="2.5" height="86" fill="#64ebd9" class="bar" style="animation-delay:-6.298s"/>
+<rect x="958" y="26" width="5" rx="2.5" height="86" fill="#64ebd9" class="bar" style="animation-delay:-6.432s"/>
+<rect x="968" y="32" width="5" rx="2.5" height="74" fill="#64ebd9" class="bar" style="animation-delay:-6.566000000000001s"/>
+<text x="500" y="80" text-anchor="middle" font-size="34" font-family="Consolas,monospace" fill="#ecf6ff">Let’s build together<tspan fill="#77ffdb" class="blink">_</tspan></text></svg>
