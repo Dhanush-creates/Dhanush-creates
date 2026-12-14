@@ -1,11 +1,11 @@
 <a href="https://dhanush-creates.github.io/dhanush-portfolio/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./terminal-still.svg">
-    <img width="100%" alt="Dhanush S · AI/ML, software and IoT · Chennai" src="./terminal.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./sunset.svg">
+    <img width="100%" alt="Dhanush S · AI/ML, software and IoT · Chennai" src="./aurora-lake.svg">
   </picture>
 </a>
 
-<p align="center"><strong>🟢 Open to internships, placements, open-source contributions and research collaborations</strong></p>
+<p align="center"><strong>🟢 Open to internships · Open-source contributions · Research collaborations</strong></p>
 
 <p align="center">
 <a href="https://dhanush-creates.github.io/dhanush-portfolio/">Portfolio ↗</a> &nbsp; / &nbsp;
@@ -36,9 +36,7 @@ Got a Python bug, React issue or AI docs that need work? [Send me an issue link.
   <a href="https://github.com/Dhanush-creates?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Dhanush-creates?label=Stars&amp;style=flat-square&amp;color=7957c4" /></a>
 </p>
 
-<a href="mailto:dhanush.cseiot@gmail.com">
-  <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./signal-still.svg">
-  <img width="100%" alt="Let’s build together — email Dhanush" src="./signal.svg">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./skyline.svg">
+  <img width="100%" alt="Pixel-art train crossing the city at twilight" src="./night-train.svg">
+</picture>
