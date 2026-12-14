@@ -1,7 +1,7 @@
 <a href="https://dhanush-creates.github.io/dhanush-portfolio/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./sunset.svg">
-    <img width="100%" alt="Dhanush S · AI/ML, software and IoT · Chennai" src="./banner.svg">
+    <img width="100%" alt="Dhanush S · AI/ML, software and IoT · Chennai" src="./aurora-lake.svg">
   </picture>
 </a>
 
