@@ -35,3 +35,8 @@ Got a Python bug, React issue or AI docs that need work? [Send me an issue link.
   <a href="https://github.com/Dhanush-creates?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Dhanush-creates?label=Followers&amp;style=flat-square&amp;color=0e8275" /></a>
   <a href="https://github.com/Dhanush-creates?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Dhanush-creates?label=Stars&amp;style=flat-square&amp;color=7957c4" /></a>
 </p>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./skyline.svg">
+  <img width="100%" alt="Pixel-art train crossing the city at twilight" src="./night-train.svg">
+</picture>
