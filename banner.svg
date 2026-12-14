@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 316" width="1000" height="316" role="img" aria-label="Dhanush S — AI, software and IoT">
+<defs>
+<linearGradient id="line" x2="1" y2="1"><stop stop-color="#6dfbff"/><stop offset=".5" stop-color="#628bff"/><stop offset="1" stop-color="#c69cff"/></linearGradient>
+<radialGradient id="bg" cx=".78" cy=".5" r=".6"><stop stop-color="#143674"/><stop offset=".55" stop-color="#101e42"/><stop offset="1" stop-color="#090f20"/></radialGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#82acff" opacity=".18"/></pattern>
+<style>
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{opacity:.25}}
+.spin,.ring{transform-origin:780px 158px;animation:orbit 32s linear infinite}
+.ring{animation-duration:13s;animation-direction:reverse}
+.light{animation:pulse 2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.spin,.ring,.light{animation:none}}
+</style>
+</defs>
+<rect width="1000" height="316" rx="24" fill="url(#bg)"/>
+<rect width="1000" height="316" rx="24" fill="url(#grid)"/>
+<g fill="none">
+<circle cx="780" cy="158" r="142" stroke="#638eff" opacity=".35" stroke-dasharray="2 7"/>
+<g class="spin"><ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(0 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(7.826086956521739 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(15.652173913043478 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(23.47826086956522 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(31.304347826086957 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(39.130434782608695 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(46.95652173913044 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(54.78260869565217 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(62.608695652173914 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(70.43478260869566 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(78.26086956521739 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(86.08695652173913 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(93.91304347826087 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(101.73913043478261 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(109.56521739130434 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(117.3913043478261 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(125.21739130434783 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(133.04347826086956 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(140.8695652173913 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(148.69565217391303 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(156.52173913043478 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(164.34782608695653 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/>
+<ellipse cx="780" cy="158" rx="123" ry="52" transform="rotate(172.17391304347825 780 158)" stroke="url(#line)" stroke-width="1.35" opacity=".86"/></g>
+<g class="ring"><circle cx="922" cy="158" r="5" fill="#86ffff"/><circle cx="638" cy="158" r="4" fill="#cfadff"/><circle cx="780" cy="16" r="3" fill="white"/></g>
+</g>
+<g font-family="Arial, sans-serif" fill="#f5f8ff">
+<circle class="light" cx="65" cy="73" r="7" fill="#51eac2"/>
+<text x="85" y="80" font-size="19" letter-spacing="3" font-family="monospace" fill="#82f4d2">OPEN TO INTERNSHIPS</text>
+<text x="55" y="179" font-size="90" font-weight="700" letter-spacing="-5">Dhanush S<tspan fill="#77a2ff">.</tspan></text>
+<text x="60" y="240" font-size="29" fill="#c0d4ff">AI / ML  ·  Software Development  ·  IoT</text>
+<text x="780" y="171" font-size="36" font-weight="bold" text-anchor="middle" letter-spacing="-2">DS</text>
+</g></svg>
