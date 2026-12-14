@@ -36,7 +36,9 @@ Got a Python bug, React issue or AI docs that need work? [Send me an issue link.
   <a href="https://github.com/Dhanush-creates?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Dhanush-creates?label=Stars&amp;style=flat-square&amp;color=7957c4" /></a>
 </p>
 
-<a href="mailto:dhanush.cseiot@gmail.com"><picture>
+<a href="mailto:dhanush.cseiot@gmail.com">
+  <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./signal-still.svg">
   <img width="100%" alt="Let’s build together — email Dhanush" src="./signal.svg">
-</picture></a>
+  </picture>
+</a>
